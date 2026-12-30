@@ -193,7 +193,6 @@ Project Link: [Repository](https://github.com/MK-DlR/mini-message-board) & [Live
 ## Acknowledgements
 
 - [The Odin Project](https://www.theodinproject.com/dashboard)
-- [Font Awesome](https://fontawesome.com/)
 - [Post Box Icon](https://icons8.com/icon/53905/post-box) by [Icons8](https://icons8.com/)
 - [Favicon Converter](https://favicon.io/favicon-converter/)
 - [Othneil Drew's Best README Template](https://github.com/othneildrew/Best-README-Template)
