@@ -109,7 +109,7 @@ To get a local copy up and running, follow these steps.
    cp .env.example .env
    ```
    Open `.env` and fill in your `DATABASE_URL`.
-4. Set up the database
+4. Set up the database<br />
    Run the following command, replacing `your_database_url` with your Neon connection string:
    ```sh
    psql your_database_url -c "CREATE TABLE messages (id SERIAL PRIMARY KEY, title VARCHAR(200) NOT NULL, text VARCHAR(500) NOT NULL, username VARCHAR(100) NOT NULL, added TIMESTAMP DEFAULT CURRENT_TIMESTAMP);"
