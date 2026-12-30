@@ -98,6 +98,7 @@ To get a local copy up and running, follow these steps.
 1. Clone the repo
    ```sh
    git clone https://github.com/MK-DlR/mini-message-board.git
+   cd mini-message-board
    ```
 2. Install dependencies
    ```sh
